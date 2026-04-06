@@ -1,0 +1,27 @@
+[
+  {
+    "format": "hot-take",
+    "platform": "linkedin",
+    "text": "Unpopular opinion: your observability stack is more complex than your actual product.\n\nThree dashboards, two APMs, and a custom alerting pipeline — to monitor a CRUD app.\n\nSimplify the system before you monitor it. Agree?"
+  },
+  {
+    "format": "tutorial",
+    "platform": "linkedin",
+    "text": "If you've ever shipped a bug because a config value was wrong in prod, here's what I do now:\n\n1. Validate all config at startup — if required values are missing, crash immediately\n2. Log every config key (redacted) on boot so you can see exactly what the app loaded\n3. Write one test that loads real config and asserts the critical values are present\n\nTry it — takes 30 minutes and saves hours of incident debugging."
+  },
+  {
+    "format": "common-mistake",
+    "platform": "x",
+    "text": "I see this mistake every week: engineers add retries without jitter.\n\nResult: thundering herd. Every caller hits the downstream at the same time after a blip.\n\nFix: add random jitter (50–500ms) to retry backoff. One line of code.\n\nHow do you handle retries in your services?"
+  },
+  {
+    "format": "question",
+    "platform": "x",
+    "text": "You inherit a codebase with zero tests and a tight deadline.\n\nDo you write tests before touching anything, or ship first and add tests after?"
+  },
+  {
+    "format": "comparison",
+    "platform": "linkedin",
+    "text": "REST vs GraphQL — the version nobody writes:\n\n• REST: predictable, cacheable, every HTTP tool works out of the box\n• GraphQL: flexible queries, but N+1 problems sneak in fast and caching gets hard\n• Both: you still need to version your contracts and handle breaking changes\n\nUse REST when clients are few and well-known. Use GraphQL when you have many clients with wildly different data needs.\n\nDefaulting to GraphQL because it feels modern is a maintenance cost, not a feature.\n\nWhich do you reach for first?"
+  }
+]

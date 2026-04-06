@@ -1,0 +1,29 @@
+node_modules/
+dist/
+web/dist/
+
+# Environment
+.env
+.env.local
+
+# Database and sessions (contain sensitive data)
+data/
+!data/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+
+# Dev
+dev-corner/
+.claude/

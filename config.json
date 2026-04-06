@@ -1,0 +1,49 @@
+{
+  "llm": {
+    "provider": "github-copilot",
+    "model": "gpt-4o"
+  },
+  "persona": {
+    "name": "",
+    "bio": "",
+    "writingStyle": "",
+    "avoidPhrases": [
+      "game-changer",
+      "revolutionary",
+      "leverage",
+      "utilize",
+      "synergy",
+      "seamless"
+    ]
+  },
+  "content": {
+    "tone": "clear, practical, senior-engineer, human",
+    "postFormats": [
+      "standard",
+      "hot-take",
+      "tutorial",
+      "comparison",
+      "common-mistake"
+    ],
+    "postsPerDay": 1
+  },
+  "publishing": {
+    "dryRun": false,
+    "mockPublish": false,
+    "requireApproval": false,
+    "enabledPlatforms": [
+      "linkedin",
+      "x"
+    ]
+  },
+  "limits": {
+    "x": {
+      "min": 120,
+      "max": 260
+    },
+    "linkedin": {
+      "min": 300,
+      "max": 1200
+    }
+  }
+}

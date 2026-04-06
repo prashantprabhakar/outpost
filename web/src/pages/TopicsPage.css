@@ -1,0 +1,155 @@
+.topics-page {
+  position: relative;
+}
+
+.topics-header {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.topics-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.topics-count {
+  background: var(--surface2);
+  color: var(--text-muted);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.add-topic-form {
+  margin-bottom: 24px;
+}
+
+.add-topic-fields {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.add-topic-fields input {
+  flex: 1;
+}
+
+.add-topic-fields select {
+  width: 180px;
+  flex-shrink: 0;
+}
+
+.topic-group {
+  margin-bottom: 28px;
+}
+
+.topic-group-title {
+  margin: 0 0 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.topic-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.topic-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+}
+
+.topic-item-body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.topic-item-title {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.topic-tags {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.topic-tag {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  border-radius: 999px;
+  padding: 1px 8px;
+  font-size: 11px;
+}
+
+.topic-item-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.topic-item-date {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.loading, .empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-muted);
+}
+
+.error-msg {
+  background: #ef444420;
+  border: 1px solid #ef444440;
+  color: #f87171;
+  padding: 12px 16px;
+  border-radius: var(--radius);
+  margin-bottom: 16px;
+}
+
+.toast {
+  position: fixed;
+  top: 70px;
+  right: 24px;
+  padding: 12px 20px;
+  border-radius: var(--radius);
+  font-size: 13px;
+  font-weight: 500;
+  z-index: 1000;
+  box-shadow: var(--shadow);
+  animation: slide-in 0.2s ease;
+}
+
+.toast-success { background: #22c55e; color: #fff; }
+.toast-error { background: var(--danger); color: #fff; }
+
+@keyframes slide-in {
+  from { transform: translateX(20px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@media (max-width: 600px) {
+  .add-topic-fields { flex-direction: column; }
+  .add-topic-fields select { width: 100%; }
+}

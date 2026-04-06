@@ -1,0 +1,8 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "moduleResolution": "node16",
+    "module": "Node16"
+  },
+  "exclude": ["node_modules", "dist", "web", "tests"]
+}
